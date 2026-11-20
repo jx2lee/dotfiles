@@ -4,6 +4,8 @@
 local targetApps = {
   ["com.mitchellh.ghostty"] = true,
   ["com.microsoft.VSCode"] = true,
+  ["com.jetbrains.intellij"] = true,
+  ["com.jetbrains.datagrip"] = true,
   -- ["com.exafunction.windsurf"] = true,
 }
 

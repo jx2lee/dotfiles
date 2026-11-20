@@ -86,7 +86,7 @@ This will:
 #### Hammerspoon Configuration
 - `hammerspoon/.hammerspoon/init.lua` is symlinked to `$HOME/.hammerspoon/init.lua` when running `./bootstrap.sh`
 - Switches the input source to English on `Esc`, `Ctrl+C`, and `Ctrl+[`
-- Applies to Ghostty and VS Code
+- Applies to Ghostty, VS Code, IntelliJ IDEA, and DataGrip
 
 #### Homebrew Packages
 Includes essential development tools and applications:
