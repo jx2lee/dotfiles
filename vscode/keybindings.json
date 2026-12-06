@@ -115,7 +115,10 @@
     },
     {
         "key": "cmd+0",
-        "command": "workbench.action.zoomReset",
+        "command": "runCommands",
+        "args": {
+            "commands": ["editor.action.fontZoomReset", "workbench.action.zoomReset"]
+        },
         "when": "editorTextFocus"
     },
     {
